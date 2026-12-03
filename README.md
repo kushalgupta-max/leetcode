@@ -8,6 +8,7 @@ this repository is used for leetcode
 | ------- |
 | [0001-two-sum](https://github.com/kushalgupta-max/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/kushalgupta-max/leetcode/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/kushalgupta-max/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/kushalgupta-max/leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/kushalgupta-max/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/kushalgupta-max/leetcode/tree/master/0042-trapping-rain-water) |
@@ -297,6 +298,7 @@ this repository is used for leetcode
 | ------- |
 | [0011-container-with-most-water](https://github.com/kushalgupta-max/leetcode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kushalgupta-max/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/kushalgupta-max/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/kushalgupta-max/leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/kushalgupta-max/leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/kushalgupta-max/leetcode/tree/master/0061-rotate-list) |
