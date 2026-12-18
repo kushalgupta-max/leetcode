@@ -1,25 +1,27 @@
 class Solution {
     public int numberOfSubstrings(String s) {
         int n=s.length();
-        int x=0;
         int count=0;
-        int max=0;
+        int j=0;
+        int k=0;
         HashMap<Character,Integer>map=new HashMap<>();
         for(int i=0;i<n;i++)
         {
-            if(!map.containsKey(s.charAt(i)))
+           map.put(s.charAt(i),map.getOrDefault(s.charAt(i),0)+1);
+            if(map.size()==3)
             {
-                x++;
-            }
-            map.put(s.charAt(i),i);
-            if(x==3)
-            {
-                max=Integer.MAX_VALUE;
-                for(Integer j:map.values())
+                while(map.size()==3)
                 {
-                    max=Math.min(max,j);
+                    map.put(s.charAt(j),map.get(s.charAt(j))-1);
+                    if(map.get(s.charAt(j))==0)
+                    {
+                        map.remove(s.charAt(j));
+                    }
+                    j++;
                 }
-            count=count+max+1;
+                j--;
+                map.put(s.charAt(j),map.getOrDefault(s.charAt(j),0)+1);
+            count=count+j+1;
             }
         }
         return count;
