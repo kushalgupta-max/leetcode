@@ -12,7 +12,7 @@ class Solution {
             int replacement=i-j+1-maxfreq;
             if(replacement>k)
             {
-                while(j>=0&&replacement!=k)
+                while(replacement!=k)
                 {
                     map.put(s.charAt(j),map.get(s.charAt(j))-1);
                     if(map.get(s.charAt(j))==0)
