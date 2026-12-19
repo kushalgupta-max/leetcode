@@ -19,10 +19,6 @@ class Solution {
                     {
                         map.remove(s.charAt(j));
                     }
-                    for(Integer v:map.values())
-                    {
-                        maxfreq=Math.max(maxfreq,v);
-                    }
                     j++;
                     replacement=i-j+1-maxfreq;
                 }
