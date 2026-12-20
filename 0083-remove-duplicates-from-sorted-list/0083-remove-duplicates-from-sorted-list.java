@@ -11,23 +11,20 @@
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
         ListNode temp=head;
-        if(temp==null)
+        ListNode tail=new ListNode(100);
+        ListNode v=tail;
+        HashSet<Integer>set=new HashSet<>();
+        while(temp!=null)
         {
-            return null;
-        }
-        while(temp.next!=null)
-        {
-            ListNode p=temp.next;
-            if(temp.next.val==temp.val)
+            if(!set.contains(temp.val))
             {
-                temp.next=temp.next.next;
-                p.next=null;
+                ListNode hell=new ListNode(temp.val);
+                v.next=hell;
+                v=v.next;
             }
-            else
-            {
-                temp=temp.next;
-            }
+            set.add(temp.val);
+            temp=temp.next;
         }
-        return head;
+        return tail.next;
     }
 }
