@@ -1,36 +1,31 @@
 class Solution {
-    public int numberOfSubarrays(int[] l, int target) {
+    public int numberOfSubarrays(int[] l, int k) {
         int n=l.length;
-        int odds=0;
-        int i=-1;
         int j=0;
         int count=0;
-        for(int k=0;k<n;k++)
+        int v=0;
+        int sub=0;
+        for(int i=0;i<n;i++)
         {
-            if(l[k]%2!=0)
+            if(l[i]%2!=0)
             {
-                odds++;
+                count++;
             }
-            if(odds==target)
+            if(count>k)
             {
-                while(l[j]%2==0)
-                {
-                    j++;
-                }
-                count=count+(j-i);
-            }
-            else if(odds>target)
-            {
-                i=j;
+                v=j+1;
                 j++;
+                count--;
+            }
+            if(count==k)
+            {
                 while(l[j]%2==0)
                 {
                     j++;
                 }
-                odds--;
-                count=count+(j-i);
+                sub=sub+j-v+1;
             }
         }
-        return count;
+        return sub;
     }
 }
