@@ -91,6 +91,7 @@ this repository is used for leetcode
 | [2778-sum-of-squares-of-special-elements](https://github.com/kushalgupta-max/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2974-minimum-number-game](https://github.com/kushalgupta-max/leetcode/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/kushalgupta-max/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3024-type-of-triangle](https://github.com/kushalgupta-max/leetcode/tree/master/3024-type-of-triangle) |
 | [3046-split-the-array](https://github.com/kushalgupta-max/leetcode/tree/master/3046-split-the-array) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/kushalgupta-max/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kushalgupta-max/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -195,6 +196,7 @@ this repository is used for leetcode
 | [2544-alternating-digit-sum](https://github.com/kushalgupta-max/leetcode/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/kushalgupta-max/leetcode/tree/master/2652-sum-multiples) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/kushalgupta-max/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3024-type-of-triangle](https://github.com/kushalgupta-max/leetcode/tree/master/3024-type-of-triangle) |
 | [3099-harshad-number](https://github.com/kushalgupta-max/leetcode/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/kushalgupta-max/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/kushalgupta-max/leetcode/tree/master/3360-stone-removal-game) |
@@ -415,6 +417,7 @@ this repository is used for leetcode
 | [2154-keep-multiplying-found-values-by-two](https://github.com/kushalgupta-max/leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2974-minimum-number-game](https://github.com/kushalgupta-max/leetcode/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/kushalgupta-max/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3024-type-of-triangle](https://github.com/kushalgupta-max/leetcode/tree/master/3024-type-of-triangle) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kushalgupta-max/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/kushalgupta-max/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3842-toggle-light-bulbs](https://github.com/kushalgupta-max/leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -686,4 +689,8 @@ this repository is used for leetcode
 | [1148-article-views-i](https://github.com/kushalgupta-max/leetcode/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/kushalgupta-max/leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kushalgupta-max/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/kushalgupta-max/leetcode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
