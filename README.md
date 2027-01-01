@@ -521,6 +521,7 @@ this repository is used for leetcode
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kushalgupta-max/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/kushalgupta-max/leetcode/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/kushalgupta-max/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/kushalgupta-max/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/kushalgupta-max/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/kushalgupta-max/leetcode/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kushalgupta-max/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -698,4 +699,8 @@ this repository is used for leetcode
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/kushalgupta-max/leetcode/tree/master/3024-type-of-triangle) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kushalgupta-max/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
